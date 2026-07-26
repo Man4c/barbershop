@@ -1,0 +1,50 @@
+/* ---------- Nav ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  backdrop-filter:blur(12px);
+  background:rgba(14,11,8,.82);
+  border-bottom:1px solid var(--line-soft);
+  box-shadow:0 12px 28px -24px rgba(0,0,0,.9);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.5px;min-width:0;min-height:44px}
+.brand .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(160deg,var(--gold-bright),#9c7a2e);
+  display:grid;place-items:center;color:#1a130a;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);
+}
+.brand small{color:var(--gold);font-family:var(--sans);font-size:9px;letter-spacing:.32em;display:block;font-weight:700;margin-top:1px}
+.nav-links{display:flex;align-items:center;gap:6px;min-width:0}
+.nav-links a{padding:9px 13px;border-radius:8px;color:var(--muted);font-size:14px;font-weight:600;transition:.15s}
+.nav-links a:hover{color:var(--cream);background:rgba(200,162,74,.08)}
+.nav-links a.active{color:var(--gold)}
+.nav-cta{margin-left:8px}
+.nav-links a.nav-cta.btn-gold,
+.nav-links a.nav-cta.btn-gold:hover,
+.nav-links a.nav-cta.btn-gold.active{
+  color:#1a130a;
+  background:linear-gradient(180deg,var(--gold-bright),var(--gold));
+  box-shadow:0 10px 24px -10px rgba(200,162,74,.7);
+}
+.nav-links a.nav-cta.btn-gold:hover{
+  box-shadow:0 14px 30px -10px rgba(200,162,74,.85);
+}
+.burger{
+  display:none;width:44px;height:44px;border-radius:9px;border:1px solid var(--line);
+  align-items:center;justify-content:center;transition:border-color .2s ease, background .2s ease;
+}
+.burger:hover,.burger.open{border-color:var(--gold);background:rgba(200,162,74,.08)}
+.burger span{
+  display:block;width:18px;height:2px;background:var(--cream);position:relative;
+  transition:background .18s ease;
+}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--cream);
+  transition:top .2s ease, transform .2s ease, background .2s ease;
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.burger.open span{background:transparent}
+.burger.open span::before{top:0;transform:rotate(45deg);background:var(--gold)}
+.burger.open span::after{top:0;transform:rotate(-45deg);background:var(--gold)}

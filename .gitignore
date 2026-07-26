@@ -1,0 +1,22 @@
+# Local tooling and editor state
+.agents/
+.codex/
+.obsidian/
+.impeccable/
+
+# Generated analysis output
+graphify-out/
+
+# Logs and local noise
+debug.log
+*.log
+Untitled.canvas
+Thumbs.db
+.DS_Store
+
+# Environment and dependency folders
+.env
+.env.*
+node_modules/
+dist/
+build/
